@@ -36,7 +36,7 @@ You can directly run the command bellow and it will automaticly clone the reposi
 - Run this command in your terminal:
 
 ```
-bash <(curl https://raw.githubusercontent.com/shell-ninja/Zsh/main/direct_install.sh)
+bash <(curl https://raw.githubusercontent.com/Crowdrocker/Zsh/main/direct_install.sh)
 ```
 
 ### Manual Installation
@@ -44,7 +44,7 @@ bash <(curl https://raw.githubusercontent.com/shell-ninja/Zsh/main/direct_instal
 - Open terminal and run these commands.
 
 ```
-git clone --depth=1 https://github.com/shell-ninja/Zsh.git
+git clone --depth=1 https://github.com/Crowdrocker/Zsh.git
 
 cd Zsh
 chmod +x install.sh
