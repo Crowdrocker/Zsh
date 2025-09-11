@@ -1,4 +1,4 @@
-<h1 align="center">Custom zsh by Shell Ninja</h1>
+<h1 align="center">Custom zsh by Crowdrocker</h1>
 
 ## Features
 
